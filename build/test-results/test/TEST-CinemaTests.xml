@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="CinemaTests" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-02-08T19:47:20.491Z" hostname="DESKTOP-GJ9K7PC" time="3.824">
+  <properties/>
+  <testcase name="start" classname="CinemaTests" time="3.824"/>
+  <system-out><![CDATA[?[1;31m
+Start test 1?[0m
+?[0;34m
+?[0m?[0;34m  .   ____          _            __ _ _
+?[0m?[0;34m /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+?[0m?[0;34m( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+?[0m?[0;34m \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+?[0m?[0;34m  '  |____| .__|_| |_|_| |_\__, | / / / /
+?[0m?[0;34m =========|_|==============|___/=/_/_/_/
+?[0m?[0;34m :: Spring Boot ::                (v3.2.0)
+?[0m?[0;34m
+?[0m?[0;34m2026-02-08T20:47:21.250+01:00  INFO 1032 --- [    Test worker] cinema.Main                              : Starting Main using Java 21.0.8 with PID 1032 (started by teo in C:\Users\teo\Desktop\Cinema Room REST Service with Java\Cinema Room REST Service with Java\task)
+?[0m?[0;34m2026-02-08T20:47:21.255+01:00  INFO 1032 --- [    Test worker] cinema.Main                              : No active profile set, falling back to 1 default profile: "default"
+?[0m?[0;34m2026-02-08T20:47:22.571+01:00  INFO 1032 --- [    Test worker] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 28852 (http)
+?[0m?[0;34m2026-02-08T20:47:22.587+01:00  INFO 1032 --- [    Test worker] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+?[0m?[0;34m2026-02-08T20:47:22.588+01:00  INFO 1032 --- [    Test worker] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.16]
+?[0m?[0;34m2026-02-08T20:47:22.645+01:00  INFO 1032 --- [    Test worker] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+?[0m?[0;34m2026-02-08T20:47:22.646+01:00  INFO 1032 --- [    Test worker] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1335 ms
+?[0m?[0;34m2026-02-08T20:47:23.308+01:00  INFO 1032 --- [    Test worker] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 14 endpoint(s) beneath base path '/actuator'
+?[0m?[0;34m2026-02-08T20:47:23.377+01:00  INFO 1032 --- [    Test worker] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 28852 (http) with context path ''
+?[0m?[0;34m2026-02-08T20:47:23.388+01:00  INFO 1032 --- [    Test worker] cinema.Main                              : Started Main in 2.534 seconds (process running for 3.793)
+?[0;34m2026-02-08T20:47:23.908+01:00  INFO 1032 --- [io-28852-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+?[0m?[0;34m2026-02-08T20:47:23.909+01:00  INFO 1032 --- [io-28852-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+?[0m?[0;34m2026-02-08T20:47:23.910+01:00  INFO 1032 --- [io-28852-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+?[0m?[1;31m
+Start test 2?[0m
+?[1;31m
+Start test 3?[0m
+?[1;31m
+Start test 4?[0m
+?[1;31m
+Start test 5?[0m
+?[1;31m
+Start test 6?[0m
+?[0;34m1c79ad51-928a-4ace-b27b-f2c208be5f22
+?[0;34mbe059107-d471-4ee1-a5fb-eb5087f3aa83
+?[1;31m
+Start test 7?[0m
+?[1;31m
+Start test 8?[0m
+?[1;31m
+Start test 9?[0m
+?[1;31m
+Start test 10?[0m
+?[1;31m
+Start test 11?[0m
+?[0;34m80291af7-bbba-4732-af2c-1f7af46678b2
+?[1;31m
+Start test 12?[0m
+?[1;31m
+Start test 13?[0m
+?[0;34meb594868-40c0-4735-8659-8e84d0621d3c
+?[0m?[0;34meb594868-40c0-4735-8659-8e84d0621d3c
+?[1;31m
+Start test 14?[0m
+?[0m?[0;34m64c55f91-53ce-45d5-a5d5-f257310d46ee
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
